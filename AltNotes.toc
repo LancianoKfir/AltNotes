@@ -1,0 +1,12 @@
+## Interface: 120107
+## Title: AltNotes
+## Notes: A note and a to-do list for each of your characters.
+## Author: LancianoKfir
+## Version: 0.1.0
+## IconTexture: Interface\Icons\INV_Misc_Note_01
+## SavedVariables: AltNotesDB
+## AddonCompartmentFunc: AltNotes_OnAddonCompartmentClick
+
+Core.lua
+UI.lua
+Main.lua
